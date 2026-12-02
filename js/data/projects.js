@@ -14,7 +14,7 @@ export const projectsData = [
   },
   {
     id: "focus-flow",
-    category: "Embedded Software",
+    category: "System Design",
     title: "Status Signaling and CI/CD",
     description: "This project is a continuation of the 'Sensor Data Acquisition' project, focusing on status signaling and continuous integration/continuous deployment (CI/CD) pipelines. A wireless communication interface is implemented to receive status information about the circuits from the management system. The sensor boards use this information to set the appropriate LED states. This wireless connection also enables over-the-air (OTA) software updates. The CI/CD pipeline automates the testing and deployment of firmware updates, ensuring that the sensor boards are always running the latest software with minimal downtime.",
     features: [
@@ -32,7 +32,7 @@ export const projectsData = [
   },
   {
     id: "dev-palette",
-    category: "Embedded Software",
+    category: "System Design",
     title: "Ultrawide Band Communication",
     description: "Application software for a wireless communication interface between an autonomous robot and several mobile units. The central node (robot) acts as a sink. The incoming data streams are packed into CAN frames and shared with the rest of the system. This is an ongoing project, and the software is still under development. The main focus is on implementing a robust communication protocol that can handle multiple data streams simultaneously while ensuring low latency and high reliability.",
     features: [
